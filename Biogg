@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanxo Bio</title>
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  overflow:hidden;
+  color:white;
+
+  background:
+  radial-gradient(circle at top,#00eaff55,transparent 35%),
+  linear-gradient(135deg,#001a33,#003b5c,#008b8b);
+}
+
+body::before{
+  content:"";
+  position:absolute;
+  width:420px;
+  height:420px;
+  background:#00eaff55;
+  border-radius:50%;
+  filter:blur(120px);
+  top:-120px;
+  right:-100px;
+}
+
+body::after{
+  content:"";
+  position:absolute;
+  width:350px;
+  height:350px;
+  background:#00ffc355;
+  border-radius:50%;
+  filter:blur(120px);
+  bottom:-100px;
+  left:-100px;
+}
+
+.card{
+  position:relative;
+  z-index:2;
+  width:100%;
+  max-width:420px;
+  background:rgba(0,15,30,.82);
+  border:1px solid rgba(0,255,255,.2);
+  border-radius:30px;
+  padding:28px 22px;
+  text-align:center;
+  backdrop-filter:blur(14px);
+  box-shadow:0 0 40px rgba(0,255,255,.25);
+}
+
+.logo{
+  width:145px;
+  height:145px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid #00eaff;
+  box-shadow:0 0 28px #00eaff;
+  margin-bottom:18px;
+}
+
+h1{
+  font-size:40px;
+  margin-bottom:10px;
+  text-shadow:0 0 20px #00eaff;
+}
+
+.bio{
+  font-size:16px;
+  color:#d7ffff;
+  line-height:1.7;
+  margin-bottom:24px;
+}
+
+.btn{
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  text-decoration:none;
+  color:white;
+  font-size:20px;
+  font-weight:bold;
+  padding:18px;
+  margin:14px 0;
+  border-radius:20px;
+  transition:.25s;
+}
+
+.btn:hover{
+  transform:translateY(-4px) scale(1.02);
+}
+
+.telegram{
+  background:linear-gradient(135deg,#00b7ff,#0077ff);
+  box-shadow:0 0 22px #00b7ff;
+}
+
+.admin{
+  background:linear-gradient(135deg,#00ffcc,#009688);
+  box-shadow:0 0 22px #00ffcc;
+}
+
+.gmail{
+  background:linear-gradient(135deg,#ff416c,#ff4b2b);
+  box-shadow:0 0 22px #ff416c;
+}
+
+.footer{
+  margin-top:20px;
+  color:#9fffff;
+  font-size:13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <img class="logo"
+  src="https://tools.irbots.com/uploads/1778424112file_13711.jpg">
+
+  <h1>WELCOME</h1>
+
+  <p class="bio">
+    សួស្តី! ខ្ញុំជា Developer & Telegram Bot Builder 💻  
+    សូមទំនាក់ទំនងតាម Telegram Channel,
+    Admin ឬ Gmail ខាងក្រោម។
+  </p>
+
+  <a class="btn telegram"
+  href="https://t.me/kanxo_zin"
+  target="_blank">
+    <i class="fa-brands fa-telegram"></i>
+    Telegram Channel
+  </a>
+
+  <a class="btn admin"
+  href="https://t.me/gito_kanxo"
+  target="_blank">
+    <i class="fa-solid fa-user"></i>
+    Contact Admin
+  </a>
+
+  <a class="btn gmail"
+  href="mailto:vyreakchan05@gmail.com">
+    <i class="fa-solid fa-envelope"></i>
+    Contact Gmail
+  </a>
+
+  <div class="footer">
+    © 2026 Kanxo Developer
+  </div>
+
+</div>
+
+</body>
+    </html>
